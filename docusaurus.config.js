@@ -54,6 +54,9 @@ const config = {
             description: 'Release notes for SteamCore PRO',
           },
         },
+        googleTagManager: {
+          containerId: 'GTM-PLXX2R99',
+        },
         theme: {
           customCss: require.resolve('./src/css/custom.css'),
         },
