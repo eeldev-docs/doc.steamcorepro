@@ -4,10 +4,31 @@
         <title>SteamCore PRO Changelog</title>
         <link>https://steamcore-pro.eeldev.com/changelog</link>
         <description>Release notes for SteamCore PRO</description>
-        <lastBuildDate>Tue, 24 Nov 2026 00:00:00 GMT</lastBuildDate>
+        <lastBuildDate>Sun, 13 Dec 2026 00:00:00 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>en</language>
+        <item>
+            <title><![CDATA[SteamCore PRO 1.3.2]]></title>
+            <link>https://steamcore-pro.eeldev.com/changelog/1-3-2</link>
+            <guid>https://steamcore-pro.eeldev.com/changelog/1-3-2</guid>
+            <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[Increased the receive buffers for Steam clan, friend, and lobby chat messages.]]></description>
+            <content:encoded><![CDATA[<ul>
+<li class="">Increased the receive buffers for <strong>Get Clan Chat Message</strong> and <strong>Get Friend Message</strong> from 1,024 to 8,193 bytes.</li>
+<li class="">Increased the receive buffer for <strong>Get Lobby Chat Entry</strong> from 1,024 to 4,096 bytes.</li>
+</ul>]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[SteamCore PRO 1.3.1]]></title>
+            <link>https://steamcore-pro.eeldev.com/changelog/1-3-1</link>
+            <guid>https://steamcore-pro.eeldev.com/changelog/1-3-1</guid>
+            <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[Fixed the output length of the Hex to Bytes Blueprint node.]]></description>
+            <content:encoded><![CDATA[<ul>
+<li class="">Fixed <strong>Hex to Bytes</strong> so the output array contains exactly the bytes decoded from the input.</li>
+</ul>]]></content:encoded>
+        </item>
         <item>
             <title><![CDATA[SteamCore PRO 1.3.0]]></title>
             <link>https://steamcore-pro.eeldev.com/changelog/1-3-0</link>
@@ -305,34 +326,6 @@ See the <a href="https://steamcore-pro.eeldev.com/docfiles/getting_started/confi
 <ul>
 <li class="">A new node, <strong>ServerTravel</strong>, has been added. This allows the server/host to switch maps using <em>SeamlessTravel</em> or <em>ServerTravel</em> rather than executing the traditional console command. It also allows the developer to use soft references to maps.<br>
 <a href="https://steamcore-pro.eeldev.com/docfiles/multiplayer/dedicated-servers/switching_maps" target="_blank" rel="noopener noreferrer" class="">See the documentation for an example</a></li>
-</ul>]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[SteamCore PRO 1.0.6.5]]></title>
-            <link>https://steamcore-pro.eeldev.com/changelog/1-0-6-5</link>
-            <guid>https://steamcore-pro.eeldev.com/changelog/1-0-6-5</guid>
-            <pubDate>Wed, 11 Jun 2025 00:00:00 GMT</pubDate>
-            <description><![CDATA[MATCHMAKING]]></description>
-            <content:encoded><![CDATA[<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="matchmaking"><strong>MATCHMAKING</strong><a href="https://steamcore-pro.eeldev.com/changelog/1-0-6-5#matchmaking" class="hash-link" aria-label="Direct link to matchmaking" title="Direct link to matchmaking" translate="no">​</a></h2>
-<ul>
-<li class="">Fixed a crash when calling “<strong>Cancel Ping Queries</strong>” function without a running query</li>
-</ul>
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="sessions"><strong>SESSIONS</strong><a href="https://steamcore-pro.eeldev.com/changelog/1-0-6-5#sessions" class="hash-link" aria-label="Direct link to sessions" title="Direct link to sessions" translate="no">​</a></h2>
-<ul>
-<li class="">If no password is set when creating a session then it will no longer hash an empty password</li>
-<li class=""><strong>Find SteamCore Pro Sessions</strong> will now return if a session is passworded</li>
-</ul>
-<p><img decoding="async" loading="lazy" src="https://steamcore-pro.eeldev.com/assets/images/01-screenshot-2025-06-11-184732-1024x440-1d6c6f9ba79a45be9f6c53644da690a9.png" width="1024" height="440" class="img_ev3q"></p>]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[SteamCore PRO 1.0.6.4]]></title>
-            <link>https://steamcore-pro.eeldev.com/changelog/1-0-6-4</link>
-            <guid>https://steamcore-pro.eeldev.com/changelog/1-0-6-4</guid>
-            <pubDate>Tue, 03 Jun 2025 00:00:00 GMT</pubDate>
-            <description><![CDATA[GENERAL]]></description>
-            <content:encoded><![CDATA[<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="general"><strong>GENERAL</strong><a href="https://steamcore-pro.eeldev.com/changelog/1-0-6-4#general" class="hash-link" aria-label="Direct link to general" title="Direct link to general" translate="no">​</a></h2>
-<ul>
-<li class="">Added support for Unreal Engine 5.6</li>
 </ul>]]></content:encoded>
         </item>
     </channel>
